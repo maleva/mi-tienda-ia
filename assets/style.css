@@ -1,0 +1,17 @@
+
+:root{--fondo:#f7f5f0;--tarjeta:#fff;--texto:#1e2a2a;--muted:#5b6b6b;--acento:#0f766e;--acento2:#b45309;--borde:#e2ddd2;--aviso:#fff7e6}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--fondo);color:var(--texto);line-height:1.65}
+a{color:var(--acento);text-decoration:none}a:hover{text-decoration:underline}
+header{background:#123332;color:#fff;padding:1rem}header .wrap,main .wrap,footer .wrap{max-width:980px;margin:auto}
+.marca{font-size:1.55rem;font-weight:800;color:#fff}.lema{color:#cfe8e2;margin:.2rem 0 .8rem}
+nav{display:flex;flex-wrap:wrap;gap:.6rem}nav a{color:#fff;border:1px solid #ffffff55;padding:.25rem .65rem;border-radius:999px;font-size:.92rem}
+main{padding:1.2rem 1rem 2.5rem}h1{line-height:1.15;font-size:clamp(1.8rem,5vw,2.7rem);margin:.4rem 0}h2{margin-top:1.8rem;line-height:1.25}h3{margin-bottom:.3rem}
+.intro{font-size:1.12rem;color:#334}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem;margin:1.2rem 0}
+.card{background:var(--tarjeta);border:1px solid var(--borde);border-radius:16px;padding:1rem;box-shadow:0 2px 10px #0000000d}.card p{color:var(--muted)}
+.tag{display:inline-block;background:#e6f4f1;color:#0b5f58;border-radius:999px;padding:.12rem .55rem;font-size:.82rem;font-weight:700}
+.aviso{background:var(--aviso);border:1px solid #f0d48a;border-left:5px solid var(--acento2);border-radius:12px;padding:.85rem 1rem;margin:1rem 0}
+.pendiente{background:#eef6f5;border:1px dashed var(--acento);border-radius:12px;padding:1rem;margin:1.4rem 0}.pendiente strong{display:block}
+table{width:100%;border-collapse:collapse;background:#fff;margin:1rem 0}th,td{border:1px solid var(--borde);padding:.65rem;text-align:left;vertical-align:top}th{background:#eef6f5}
+.meta{color:var(--muted);font-size:.95rem}ul,ol{padding-left:1.3rem}footer{background:#123332;color:#d7e8e4;padding:1.4rem 1rem}footer a{color:#fff}
+.boton{display:inline-block;background:var(--acento);color:#fff;padding:.65rem 1rem;border-radius:999px;font-weight:700}.boton:hover{text-decoration:none;background:#0b5f58}
+@media(max-width:640px){table{font-size:.92rem}th,td{padding:.5rem}}

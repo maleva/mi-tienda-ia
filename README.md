@@ -10,11 +10,12 @@ Web estática de guías de casa y taller práctico, preparada para publicarse gr
 - `aviso-legal.html`, `privacidad.html`, `contacto.html` — páginas legales y de contacto.
 - `assets/style.css` — estilos.
 
-## Antes de publicar
+## Estado
 
-1. Completa todos los marcadores `[COMPLETAR ANTES DE PUBLICAR: ...]` del aviso legal, privacidad y contacto.
-2. Revisa cada guía y firma solo lo que puedas sostener: nada de reseñas falsas ni «lo he probado» sin haberlo probado.
-3. Sube el contenido a un repositorio público nuevo y activa GitHub Pages. No mezcles esta web con la web B2B de servicios.
+- Publicada gratis en GitHub Pages: https://maleva.github.io/mi-tienda-ia/ (repositorio público `maleva/mi-tienda-ia`). No mezcles esta web con la web B2B de servicios.
+- Aviso legal, privacidad y contacto completados el 16-12-2026 con los datos que Manuel ya publica en su web de servicios (nombre, correo y localidad), sin NIF ni domicilio postal exacto.
+- Revisa cada guía y firma solo lo que puedas sostener: nada de reseñas falsas ni «lo he probado» sin haberlo probado.
+- Si se añade analítica, formularios o cookies no esenciales, actualiza antes `privacidad.html`.
 
 ## Cuando tengas la cuenta de afiliado
 
